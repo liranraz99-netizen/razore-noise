@@ -11,7 +11,7 @@
   });
   // cookie notice (no trackers installed)
   var c=document.querySelector('.cookie'),k='noise_cookie_ack',seen=false;
-  try{seen=!!window.localStorage.getItem(k);}catch(e){}
+  // TODO: persist choice on production domain (preview host disallows web storage)
   if(c&&!seen){c.classList.add('show');
-    c.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){try{localStorage.setItem(k,b.dataset.v||'1');}catch(e){}c.classList.remove('show');});});}
+    c.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){window.__noiseAck=b.dataset.v||'1';c.classList.remove('show');});});}
 })();
