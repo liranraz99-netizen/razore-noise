@@ -358,7 +358,7 @@ a.lseo-card:hover,a.lseo-card:focus-visible{border-color:var(--lseo-accent);box-
 .lseo-fab>a{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;border-radius:10px;font-weight:700;text-decoration:none;white-space:nowrap;position:static!important;box-shadow:none!important;margin:0!important;inset:auto!important}
 .lseo-fab .lseo-fab-lead{background:#fff;color:#1a1a1a;border:2px solid currentColor}
 .lseo-fab .lseo-fab-call{background:#1a1a1a;color:#fff}
-body{padding-bottom:72px}}
+body{padding-bottom:72px}.cookie,.cookie-banner,.cookiebar{bottom:76px!important}}
 
 /* lseo:end */
 
