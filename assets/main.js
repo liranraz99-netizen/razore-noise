@@ -33,3 +33,6 @@
   if(c&&!seen){c.classList.add('show');
     c.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){window.__noiseAck=b.dataset.v||'1';c.classList.remove('show');});});}
 })();
+
+/* qa:cookie-strip */
+(function(){function m(){var h=0;document.querySelectorAll('.lseo-fab,.callbar,.mob-cta,.qa-mbar').forEach(function(e){var r=e.getBoundingClientRect(),s=getComputedStyle(e);if(s.position==='fixed'&&s.display!=='none'&&r.height>0&&r.bottom>=innerHeight-2)h=Math.max(h,r.height);});document.documentElement.style.setProperty('--qa-fab-h',h+'px');}if(document.readyState!=='loading')m();else document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);addEventListener('resize',m);})();
