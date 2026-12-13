@@ -11,7 +11,7 @@
       var hp=f.querySelector('[name="_honey"]');if(hp&&hp.value){return;}
       var fi=f.querySelector('input[type="file"]'),fe=f.querySelector('.file-err');if(fe){fe.hidden=true;fe.textContent='';}
       if(fi&&fi.files&&fi.files.length){var tot=0,q;for(q=0;q<fi.files.length;q++){tot+=fi.files[q].size;}
-        if(tot>10*1024*1024){if(fe){fe.textContent='الملفات كبيرة جدًا ('+(tot/1048576).toFixed(1)+'MB). الحد الأقصى هو 10MB في المجموع. يمكن تصغير الملفات أو لصق رابط لمحرك أقراص شبكي في الحقل أدناه.';fe.hidden=false;fe.focus();}return;}
+        if(tot>10*1024*1024){if(fe){fe.textContent='الملفات كبيرة جدًا ('+(tot/1048576).toFixed(1)+'MB). الحد الأقصى هو 10MB في المجموع. يمكن تصغير الملفات أو لصق رابط إلى محرك أقراص شبكي في الحقل أدناه.';fe.hidden=false;fe.focus();}return;}
         var nx=f.querySelector('[name="_next"]');if(nx){nx.value=new URL('thank-you.html',location.href).href;}
         var sb=f.querySelector('button[type="submit"]');if(sb){sb.disabled=true;sb.setAttribute('aria-busy','true');}
         f.submit();return;}
